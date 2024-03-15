@@ -1,6 +1,6 @@
 <div align="center">
 
-## REQUISITOS NÃO FUNCIONAIS.
+# Requisitos não Funcionais do AnimeStream
 
 | Requisitos | Descrições|
 | ----------- | ----------- |
