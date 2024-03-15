@@ -2,7 +2,7 @@
 
 # Requisitos Funcionais do AnimeStream
 	
-Código | Requisito | Prioridade
+Códigos | Requisitos | Prioridades
 -- | -- | --
 RF01 | O sistema deve permitir o login de 				usuários. | (X) funcional 		              
 RF02 | O sistema deve permitir o cadastro de 				novos usuários. | (X) funcional				
