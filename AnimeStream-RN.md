@@ -1,3 +1,5 @@
+<div align="center">
+
 # Regras de Negócio do AnimeStream
 	
 Códigos | Requisitos | Prioridades
@@ -13,3 +15,4 @@ RN 08 | O sistema deve Oferecer uma experiência de streaming conveniente e aces
 RN 09 | O sistema deve Atrair e reter assinantes globais através de uma ampla gama de conteúdo, incluindo animes | (X) RN
 RN 10 | O sistema deve Atrair assinantes através de uma variedade de títulos exclusivos e uma experiência de usuário de alta qualidade. | (X) RN
 
+</div>
