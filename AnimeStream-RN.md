@@ -1,6 +1,6 @@
-
+# Regras de Negócio do AnimeStream
 	
-Código | Requisito | Prioridade
+Códigos | Requisitos | Prioridades
 -- | -- | --
 RN 01 | O sistema deve proteger os dados do Usuário | (X) RN
 RN 02 | O sistema deve gerenciar filmes | (X) RN 
