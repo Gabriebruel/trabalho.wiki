@@ -1,9 +1,8 @@
 <div align="center">
 
-## REQUISITOS NÃO FUNCIONAIS
-Na sequência, são apresentados os requisitos não funcionais que representam declarações sobre a qualidade do comportamento do software ou, até mesmo, restrições sobre como ele produz um resultado desejado.
+## REQUISITOS NÃO FUNCIONAIS.
 
-| Requisito | Descrição|
+| Requisitos | Descrições|
 | ----------- | ----------- |
 |  Linguagem para o front-end| Html, css e JavaScript.|
 |  Linguagem para o back-end| Node.js e Express.|
