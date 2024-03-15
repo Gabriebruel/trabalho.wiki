@@ -1,3 +1,5 @@
+<div align="center">
+
 # Requisitos Funcionais do AnimeStream
 	
 Código | Requisito | Prioridade
@@ -13,4 +15,4 @@ RF08 | O sistema deve permitir trocar de episodio por botão de skipped 				 | (
 RF09 | O sistema deve permitir bloquear títulos 				 | (X) funcional				
 RF010 | O sistema deve permitir acelera os animes abertos				 | (X) funcional				
 
-
+</div>
