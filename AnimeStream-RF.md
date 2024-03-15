@@ -5,7 +5,7 @@
 Códigos | Requisitos | Prioridades
 -- | -- | --
 RF01 | O sistema deve permitir o login de 				usuários. |   (X) Essencial (   ) Desejável (   ) 	Opcional		              
-RF02 | O sistema deve permitir o cadastro de 				novos usuários. | 	 (X) Essencial (   ) Desejável (   ) 				Opcional			
+RF02 | O sistema deve permitir o cadastro de 				novos usuários. | 	 (X) Essencial (   ) Desejável (   ) 	Opcional			
 RF03 | O sistema deve permitir favoritar títulos preferidos 				   | ( ) Essencial (X) Desejável (   ) 				Opcional				
 RF04 | O sistema deve permitir criar uma conta personalizada				 |  (X) Essencial (   ) Desejável (   ) 				Opcional				
 RF05 | O sistema deve permitir  reprodução em alta qualidade 				 | (  ) Essencial (X) Desejável (   ) 				Opcional				
