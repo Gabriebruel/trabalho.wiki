@@ -1,3 +1,4 @@
+<div align="center">
 
 ## REQUISITOS NÃO FUNCIONAIS
 Na sequência, são apresentados os requisitos não funcionais que representam declarações sobre a qualidade do comportamento do software ou, até mesmo, restrições sobre como ele produz um resultado desejado.
@@ -14,3 +15,5 @@ Na sequência, são apresentados os requisitos não funcionais que representam d
 | Desenvolvido para: | Desktop(web). |
 | Acessibilidade | Leitor de tela para pessoas cegas.|
 | Personalização conforme o pais do usuário | Dependendo do país que o usuário estiver logado, as recomendações dos animes serão com base nos que usuários do país estão assistindo. |
+
+</div>
