@@ -3,10 +3,10 @@ Optamos pela técnica de entrevista porque oferece uma comunicação direta e de
 Vantagens da entrevista:
 * Comunicação direta
 
-* Detalhamento das informações: Durante as entrevistas, é possível explorar detalhadamente as expectativas e requisitos dos stakeholders, o que ajuda a evitar mal-entendidos e a garantir que todas as informações relevantes sejam capturadas.
+* Detalhamento das informações;
 
-* Adaptação às características específicas: A flexibilidade das entrevistas permite que os entrevistadores adaptem suas abordagens e perguntas de acordo com as características únicas da empresa, do sistema e dos stakeholders envolvidos, garantindo uma elicitação de requisitos mais precisa e abrangente.
+* Adaptação às características específicas;
 
-* Troca de informações eficaz: As entrevistas proporcionam um ambiente propício para uma troca de informações eficaz, facilitando a comunicação bidirecional entre os entrevistadores e os stakeholders e promovendo um melhor entendimento mútuo das necessidades e expectativas.
+* Troca de informações eficaz;
 
-* Valorização da interação humana: Em empresas onde a interação humana é valorizada, as entrevistas são uma escolha natural, pois permitem uma conexão pessoal entre os entrevistadores e os stakeholders, promovendo um ambiente colaborativo e de confiança.
+* Valorização da interação humana;
