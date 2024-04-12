@@ -5,7 +5,7 @@ Este projeto visa fornecer uma experiência de streaming de anime fluida e agrad
 
 Por meio deste projeto, pretendemos não apenas criar uma plataforma de streaming de anime robusta e eficiente, mas também construir uma comunidade vibrante e engajada de fãs de anime, compartilhando e descobrindo novos títulos, participando de discussões e contribuindo para a experiência geral do usuário.
 
-**## Composição da equipe: **
+**Composição da equipe:**
 * Gabriel Garcia Hintze - UX Designer 
 * Henrique Assink - Desenvolvedor
 * Isabely Nunes - Analista de requisitos
