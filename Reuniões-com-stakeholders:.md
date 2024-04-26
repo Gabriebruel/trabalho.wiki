@@ -15,7 +15,6 @@ I. Apresentação de projeto
 
 II. Conclusão
 - A proxima reunião será realizada em 10/04/2024.
-<br>
 
 ## **Reunião II (10/04/2024)**
 Local: Sala de aula
@@ -35,7 +34,6 @@ I. Recapitulação da reunião anterior
 
 II. Conclusão
 - A proxima reunião será realizada em 12/04/2024.
-
 ## **Reunião II (12/04/2024)**
 Local: Sala de aula
 <br>
