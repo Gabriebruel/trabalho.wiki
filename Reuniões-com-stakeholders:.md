@@ -4,7 +4,6 @@ Local: Sala de aula
 Data: 05/04/2024
 <br>
 Hora: 14:27
-<br>
 
 **Detalhes da Reunião:**
 <br>
