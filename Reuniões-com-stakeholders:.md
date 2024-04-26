@@ -90,3 +90,23 @@ I. Recapitulação da reunião anterior
 
 II. Conclusão
 - A próxima reunião será realizada em 24/04/2024.
+
+## **Reunião V (19/04/2024)**
+Local: Sala de aula
+<br>
+Data: 24/04/2024
+<br>
+Hora: 15:00
+<br>
+
+**Detalhes da Reunião:**
+<br>
+I. Recapitulação da reunião anterior
+- Foi repassado os topicos principais da reunião anterior;
+- O design apresentou mais 2 paginas de prototipo que foram finalizadas;
+- Os analistas de requisitos solicitaram a presença do cliente na proxima reunião;
+- O gerente de projeto agendou a entrega de requisitos funcionais para a próxima reunião;
+
+
+II. Conclusão
+- A próxima reunião será realizada em 24/04/2024.
