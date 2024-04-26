@@ -1,4 +1,4 @@
-### Desenvolvimento do Software: Scrum
+##Scrum
 
 Escolhemos usar o Scrum para fazer o site porque é uma maneira simples e flexível de trabalhar. Aqui está o porquê:
 
