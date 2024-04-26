@@ -18,7 +18,7 @@ II. Conclusão
 - A proxima reunião será realizada em 10/04/2024.
 <br>
 
-### **Reunião II (10/04/2024)**
+## **Reunião II (10/04/2024)**
 Local: Sala de aula
 <br>
 Data: 10/04/2024
