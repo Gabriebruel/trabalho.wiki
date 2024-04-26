@@ -13,5 +13,5 @@ RF06 | O sistema deve permitir busca avançada por títulos e gêneros das serie
 RF07 | O sistema deve permitir trocar de episodio por botão de skipped 	das series e filmes 			 |  ( ) Essencial (X) Desejável (   ) 				Opcional				
 RF08 | O sistema deve permitir bloquear títulos 				 |  (X) Essencial (   ) Desejável (   ) 				Opcional				
 RF09 | O sistema deve permitir acelerar a velocidade dos animes abertos				 |  (  ) Essencial (X) Desejável (   ) 				Opcional				
-
+RN 10 | O sistema deve gerenciar filmes 
 </div>
