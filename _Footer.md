@@ -1,5 +1,5 @@
 <footer>
-    <div style="text-align: center;>
+    <div style= "text-align: center;">
         <img src="https://github.com/Gabriebruel/trabalho/assets/163344533/c2ca7fce-f742-466f-acb1-c4a2b15c430d" alt="Logo do AnimeStream" style="width: 100px;">
         <p>Desenvolvido por:</p>
         <ul style="list-style-type: none; padding: 0;">
