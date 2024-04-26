@@ -35,3 +35,20 @@ I. Recapitulação da reunião anterior
 
 II. Conclusão
 - A proxima reunião será realizada em 12/04/2024.
+
+## **Reunião II (12/04/2024)**
+Local: Sala de aula
+<br>
+Data: 12/04/2024
+<br>
+Hora: 13:53
+<br>
+
+I. Recapitulação da reunião anterior
+- Foi repassado os topicos principais da reunião anterior;
+- Os desenvolvedores de código apresentaram em conjunto dos analistas de requisitos;
+- O gerente de projeto solicitou uma data para a apresentação dos requisitos;
+- O design apresentou 5 paginas de prototipo que foram finalizadas;
+
+II. Conclusão
+- A proxima reunião será realizada em 17/04/2024.
