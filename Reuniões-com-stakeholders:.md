@@ -16,3 +16,23 @@ I. Apresentação de projeto
 
 II. Conclusão
 - A proxima reunião será realizada em 10/04/2024.
+<br>
+
+### **Reunião I (10/04/2024**
+Local: Sala de aula
+<br>
+Data: 10/04/2024
+<br>
+Hora: 14:00
+<br>
+
+**Detalhes da Reunião:**
+<br>
+I. Recapitulação da reunião anterior
+- Foi repassado os topicos principais da reunião anterior;
+- Nosso gerente de projetos irá passar o cronograma de realização de atividades;
+- Os desenvolvedores de código iram começar a separar as informações;
+- O pessoal do design deverá começar a organizar o prototipo;
+
+II. Conclusão
+- A proxima reunião será realizada em 12/04/2024.
