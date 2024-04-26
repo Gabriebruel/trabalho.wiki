@@ -2,7 +2,7 @@
 
 ```mermaid
   graph RL;
-      AnimeStream -->Casos de uso;
+      A-->B;
       A-->C;
       B-->D;
       C-->D;
