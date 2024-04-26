@@ -4,8 +4,8 @@
 
 
 ##  Membros
-*  Gabriel Garcia Hintze
-* Lucas Quadros Batista
-* Isabely Nunes
+* Gabriel Garcia Hintze
 * Henrique Assink
+* Isabely Nunes
+* Lucas Quadros Batista
 * Sara Cristina
