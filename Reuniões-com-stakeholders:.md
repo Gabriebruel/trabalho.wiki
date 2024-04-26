@@ -6,8 +6,10 @@ Data: 05/04/2024
 Hora: 14:27
 <br>
 
-**Detalhes da Agenda**
+**Detalhes da Reunião:**
+
 I. Apresentação de projeto
+
 - Será recebido o cliente para definição de projeto;
 - Nosso gerente de projetos definira quem conduzirá a entrevista com o cliente;
 - Deverá ser usado o método brainstorming , para levantar o que o cliente deseja e espera do projeto;
