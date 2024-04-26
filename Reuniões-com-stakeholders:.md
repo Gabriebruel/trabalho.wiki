@@ -53,3 +53,20 @@ I. Recapitulação da reunião anterior
 
 II. Conclusão
 - A proxima reunião será realizada em 17/04/2024.
+
+## **Reunião IIII (17/04/2024)**
+Local: Sala de aula
+<br>
+Data: 17/04/2024
+<br>
+Hora: 15:00
+<br>
+
+**Detalhes da Reunião:**
+<br>
+I. Recapitulação da reunião anterior
+- Foi repassado os topicos principais da reunião anterior;
+- O design apresentou mais 5 paginas de prototipo que foram finalizadas;
+
+II. Conclusão
+- A proxima reunião será realizada em 17/04/2024.
