@@ -8,7 +8,8 @@
             <li><a href="https://github.com/inunesss">Isabely</a></li>
             <li><a href="https://github.com/AssinkHenrique">Henrique</a></li>
         </ul>
-        <p>Contribua para o projeto em nosso <a href="https://github.com/Gabriebruel/trabalho">repositório</a>.</p>
+        <p>Para mais informações, visite nossa <a href="https://github.com/Gabriebruel/trabalho/wiki">Wiki</a>.</p>
     </div>
 </footer>
+
 
