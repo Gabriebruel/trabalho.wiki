@@ -4,9 +4,10 @@
         <p>Desenvolvido por:</p>
         <ul style="list-style-type: none; padding: 0;">
             <li><a href="https://github.com/Gabriebruel">Gabriel</a></li>
-            <li><a href="https://github.com/LucasGit07">Lucas</a></li>
-            <li><a href="https://github.com/inunesss">Isabely</a></li>
             <li><a href="https://github.com/AssinkHenrique">Henrique</a></li>
+            <li><a href="https://github.com/inunesss">Isabely</a></li>
+            <li><a href="https://github.com/LucasGit07">Lucas</a></li>
+            <li><a href="https://github.com/AssinkHenrique">Sara</a></li>
         </ul>
  <p>Contribua para o projeto em nosso <a href="https://github.com/Gabriebruel/trabalho">repositório</a>.</p>
     </div>
