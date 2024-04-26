@@ -11,10 +11,10 @@ I. Apresentação de projeto
 - Será recebido o cliente para definição de projeto;
 - Nosso gerente de projetos definira quem conduzirá a entrevista com o cliente;
 - Deverá ser usado o método brainstorming , para levantar o que o cliente deseja e espera do projeto;
-- Será passado para o cliente um roteiro de datas para proximas reuniões;
+- Será passado para o cliente um roteiro de datas para próximas reuniões;
 
 II. Conclusão
-- A proxima reunião será realizada em 10/04/2024.
+- A próxima reunião será realizada em 10/04/2024.
 
 ## **Reunião II (10/04/2024)**
 Local: Sala de aula
@@ -33,7 +33,7 @@ I. Recapitulação da reunião anterior
 - O pessoal do design deverá começar a organizar o protótipo;
 
 II. Conclusão
-- A proxima reunião será realizada em 12/04/2024.
+- A próxima reunião será realizada em 12/04/2024.
 
 ## **Reunião III (12/04/2024)**
 Local: Sala de aula
@@ -46,15 +46,15 @@ Hora: 13:53
 **Detalhes da Reunião:**
 <br>
 I. Recapitulação da reunião anterior
-- Foi repassado os topicos principais da reunião anterior;
+- Foi repassado os tópicos principais da reunião anterior;
 - Os desenvolvedores de código apresentaram em conjunto dos analistas de requisitos;
 - O gerente de projeto solicitou uma data para a apresentação dos requisitos;
-- O design apresentou 5 paginas de prototipo que foram finalizadas;
+- O design apresentou 5 paginas de protótipo que foram finalizadas;
 
 II. Conclusão
-- A proxima reunião será realizada em 17/04/2024.
+- A próxima reunião será realizada em 17/04/2024.
 
-## **Reunião IIII (17/04/2024)**
+## **Reunião IV (17/04/2024)**
 Local: Sala de aula
 <br>
 Data: 17/04/2024
@@ -65,8 +65,28 @@ Hora: 15:00
 **Detalhes da Reunião:**
 <br>
 I. Recapitulação da reunião anterior
-- Foi repassado os topicos principais da reunião anterior;
-- O design apresentou mais 5 paginas de prototipo que foram finalizadas;
+- Foi repassado os tópicos principais da reunião anterior;
+- O design apresentou mais 5 paginas de protótipo que foram finalizadas;
 
 II. Conclusão
-- A proxima reunião será realizada em 17/04/2024.
+- A próxima reunião será realizada em 17/04/2024.
+
+## **Reunião V (17/04/2024)**
+Local: Sala de aula
+<br>
+Data: 19/04/2024
+<br>
+Hora: 15:00
+<br>
+
+**Detalhes da Reunião:**
+<br>
+I. Recapitulação da reunião anterior
+- Foi repassado os topicos principais da reunião anterior;
+- O design apresentou mais 2 paginas de prototipo que foram finalizadas;
+- Os analistas de requisitos solicitaram a presença do cliente na proxima reunião;
+- O gerente de projeto agendou a entrega de requisitos funcionais para a próxima reunião;
+
+
+II. Conclusão
+- A próxima reunião será realizada em 24/04/2024.
