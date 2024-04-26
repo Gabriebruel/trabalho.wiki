@@ -1,7 +1,12 @@
-
-<div align="center">
-
-![Logo do AnimeStream](https://github.com/Gabriebruel/trabalho/assets/163344533/c2ca7fce-f742-466f-acb1-c4a2b15c430d)
-Desenvolvido por [Gabriel](https://github.com/Gabriebruel), [Lucas](https://github.com/LucasGit07), [Isabely](https://github.com/inunesss), [Henrique](https://github.com/AssinkHenrique) 
-![Logo do AnimeStream](https://github.com/Gabriebruel/trabalho/assets/163344533/c2ca7fce-f742-466f-acb1-c4a2b15c430d)
-</div>
+<footer>
+    <div style="text-align: center;">
+        <img src="https://github.com/Gabriebruel/trabalho/assets/163344533/c2ca7fce-f742-466f-acb1-c4a2b15c430d" alt="Logo do AnimeStream" style="width: 100px;">
+        <p>Desenvolvido por:</p>
+        <ul style="list-style-type: none; padding: 0;">
+            <li><a href="https://github.com/Gabriebruel">Gabriel</a></li>
+            <li><a href="https://github.com/LucasGit07">Lucas</a></li>
+            <li><a href="https://github.com/inunesss">Isabely</a></li>
+            <li><a href="https://github.com/AssinkHenrique">Henrique</a></li>
+        </ul>
+    </div>
+</footer>
