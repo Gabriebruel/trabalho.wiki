@@ -16,7 +16,7 @@ I. Apresentação de projeto
 II. Conclusão
 - A proxima reunião será realizada em 10/04/2024.
 
-## **Reunião III (10/04/2024)**
+## **Reunião II (10/04/2024)**
 Local: Sala de aula
 <br>
 Data: 10/04/2024
@@ -34,7 +34,8 @@ I. Recapitulação da reunião anterior
 
 II. Conclusão
 - A proxima reunião será realizada em 12/04/2024.
-## **Reunião II (12/04/2024)**
+
+## **Reunião III (12/04/2024)**
 Local: Sala de aula
 <br>
 Data: 12/04/2024
@@ -42,6 +43,8 @@ Data: 12/04/2024
 Hora: 13:53
 <br>
 
+**Detalhes da Reunião:**
+<br>
 I. Recapitulação da reunião anterior
 - Foi repassado os topicos principais da reunião anterior;
 - Os desenvolvedores de código apresentaram em conjunto dos analistas de requisitos;
