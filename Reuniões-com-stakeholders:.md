@@ -69,9 +69,9 @@ I. Recapitulação da reunião anterior
 - O design apresentou mais 5 paginas de protótipo que foram finalizadas;
 
 II. Conclusão
-- A próxima reunião será realizada em 17/04/2024.
+- A próxima reunião será realizada em 19/04/2024.
 
-## **Reunião V (17/04/2024)**
+## **Reunião V (19/04/2024)**
 Local: Sala de aula
 <br>
 Data: 19/04/2024
