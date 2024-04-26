@@ -1,7 +1,10 @@
-Reunião I
+### **Reunião I**
 Local: Sala de aula
+<br>
 Data: 05/04/2024
+<br>
 Hora: 14:27
+<br>
 
 **Detalhes da Agenda**
 I. Apresentação de projeto
