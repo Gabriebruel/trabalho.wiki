@@ -1,8 +1,8 @@
 # Diagrama
 
 ```mermaid
-  graph TD;
-      A-->B;
+  graph RL;
+      AnimeStream -->Casos de uso;
       A-->C;
       B-->D;
       C-->D;
