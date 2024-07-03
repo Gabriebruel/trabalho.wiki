@@ -91,7 +91,7 @@ I. Recapitulação da reunião anterior
 II. Conclusão
 - A próxima reunião será realizada em 24/04/2024.
 
-## **Reunião V (19/04/2024)**
+## **Reunião VI (19/04/2024)**
 Local: Sala de aula
 <br>
 Data: 24/04/2024
