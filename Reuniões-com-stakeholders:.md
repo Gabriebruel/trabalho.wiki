@@ -110,3 +110,66 @@ I. Recapitulação da reunião anterior
 
 II. Conclusão
 - A próxima reunião será realizada em 24/04/2024.
+
+## **Reunião VII (24/04/2024)**
+Local: Sala de aula
+<br>
+Data: 24/04/2024
+<br>
+Hora: 15:55
+<br>
+
+
+*Detalhes da Reunião:*
+<br>
+I. Recapitulação da reunião anterior
+- Foi repassado os tópicos principais da reunião anterior;
+- O design apresentou mais 1 pagina de protótipo que foram finalizadas;
+- Os analistas de requisitos e o  cliente discutiram parte do protótipo;
+- Entrega de requisitos funcionais foi prorrogada;
+
+
+II. Conclusão
+- A próxima reunião será realizada em 26/04/2024.
+
+## **Reunião VIII (26/04/2024)**
+Local: Sala de aula
+<br>
+Data: 26/04/2024
+<br>
+Hora: 16:24
+<br>
+
+
+*Detalhes da Reunião:*
+<br>
+I. Recapitulação da reunião anterior
+- Foi repassado os tópicos principais da reunião anterior;
+- O design apresentou mais 1 pagina de protótipo que foram finalizadas;
+- O cliente pediu redefinição de cores para o site;
+- Entrega de requisitos funcionais;
+
+
+II. Conclusão
+- A próxima reunião será realizada em 01/05/2024.
+
+## *Reunião IX (01/05/2024)*
+Local: Sala de aula
+<br>
+Data: 01/05/2024
+<br>
+Hora: 14:46
+<br>
+
+
+*Detalhes da Reunião:*
+<br>
+I. Recapitulação da reunião anterior
+- Foi repassado os tópicos principais da reunião anterior;
+- O design apresentou mais 3 paginas de protótipo que foram finalizadas;
+- Foi apresentado a remodelação do site;
+- Foi solicitado pelo líder de projeto as regras de negócios;
+
+
+II. Conclusão
+- A próxima reunião será realizada em 03/05/2024.
