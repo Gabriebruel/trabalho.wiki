@@ -153,7 +153,7 @@ I. Recapitulação da reunião anterior
 II. Conclusão
 - A próxima reunião será realizada em 01/05/2024.
 
-## *Reunião IX (01/05/2024)*
+## **Reunião IX (01/05/2024)**
 Local: Sala de aula
 <br>
 Data: 01/05/2024
