@@ -16,6 +16,8 @@ I. Apresentação de projeto
 II. Conclusão
 - A próxima reunião será realizada em 10/04/2024.
 
+
+
 ## **Reunião II (10/04/2024)**
 Local: Sala de aula
 <br>
@@ -174,7 +176,7 @@ I. Recapitulação da reunião anterior
 II. Conclusão
 - A próxima reunião será realizada em 03/05/2024.
 
- Reunião X (03/05/2024)
+## Reunião X (03/05/2024)
 Local: Sala de aula
 <br>
 Data: 03/05/2024
@@ -194,3 +196,106 @@ I. Recapitulação da reunião anterior
 
 II. Conclusão
 - A próxima reunião será realizada em 08/05/2024.
+
+## Reunião XI (08/05/2024)
+Local: Sala de aula
+<br>
+Data: 08/05/2024
+<br>
+Hora: 14:00
+<br>
+
+
+Detalhes da Reunião:
+<br>
+I. Recapitulação da reunião anterior
+- Foi repassado os tópicos principais da reunião anterior;
+- O design apresentou mais 1 pagina de protótipo que foi finalizada;
+- A equipe finalizou parte das tarefas solicitadas ;
+- Foi solicitado o cliente para próxima reunião;
+
+II. Conclusão
+- A próxima reunião será realizada em 10/05/2024.
+
+## Reunião XIII (15/05/2024)
+Local: Sala de aula
+<br>
+Data: 15/05/2024
+<br>
+Hora: 15:44
+<br>
+
+
+Detalhes da Reunião:
+<br>
+I. Recapitulação da reunião anterior
+- Foi repassado os tópicos principais da reunião anterior;
+- O design apresentou mais 1 pagina de protótipo que foi finalizada;
+- O cliente e a equipe discutiram sobre o andamento do site;
+
+
+II. Conclusão
+- A próxima reunião será realizada em 17/05/2024.
+
+## Reunião XIII (15/05/2024)
+Local: Sala de aula
+<br>
+Data: 15/05/2024
+<br>
+Hora: 15:44
+<br>
+
+
+Detalhes da Reunião:
+<br>
+I. Recapitulação da reunião anterior
+- Foi repassado os tópicos principais da reunião anterior;
+- O design apresentou mais 1 pagina de protótipo que foi finalizada;
+- O cliente e a equipe discutiram sobre o andamento do site;
+
+
+II. Conclusão
+- A próxima reunião será realizada em 17/05/2024.
+
+## Reunião XIV (17/05/2024)
+Local: Sala de aula
+<br>
+Data: 17/05/2024
+<br>
+Hora: 14:00
+<br>
+
+
+Detalhes da Reunião:
+<br>
+I. Recapitulação da reunião anterior
+- Foi repassado os tópicos principais da reunião anterior;
+- O design apresentou mais 1 pagina de protótipo que foi finalizada;
+- A equipe se reuniu para solicitar melhora no sinal wifi;
+
+
+
+II. Conclusão
+- A próxima reunião será realizada em 22/05/2024.
+
+## Reunião XIV (22/05/2024)
+Local: Sala de aula
+<br>
+Data: 22/05/2024
+<br>
+Hora: 14:58
+<br>
+
+
+Detalhes da Reunião:
+<br>
+I. Recapitulação da reunião anterior
+- Foi repassado os tópicos principais da reunião anterior;
+- O design apresentou o protótipo que foi finalizado;
+- Foi solicitado a presença do cliente na próxima reunião;
+- Os analistas entregaram todos os requisitos prontos;
+
+
+
+II. Conclusão
+- A próxima reunião será realizada em 24/05/2024.
