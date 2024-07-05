@@ -173,3 +173,24 @@ I. Recapitulação da reunião anterior
 
 II. Conclusão
 - A próxima reunião será realizada em 03/05/2024.
+
+ Reunião X (03/05/2024)
+Local: Sala de aula
+<br>
+Data: 03/05/2024
+<br>
+Hora: 14:00
+<br>
+
+
+Detalhes da Reunião:
+<br>
+I. Recapitulação da reunião anterior
+- Foi repassado os tópicos principais da reunião anterior;
+- O design apresentou mais 1 pagina de protótipo que foi finalizada;
+- Foi revisado o protótipo;
+- As regras de negócios foram apresentadas;
+
+
+II. Conclusão
+- A próxima reunião será realizada em 08/05/2024.
