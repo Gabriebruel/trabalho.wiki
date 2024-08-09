@@ -278,7 +278,7 @@ I. Recapitulação da reunião anterior
 II. Conclusão
 - A próxima reunião será realizada em 22/05/2024.
 
-## Reunião XIV (22/05/2024)
+## Reunião XV (22/05/2024)
 Local: Sala de aula
 <br>
 Data: 22/05/2024
@@ -292,10 +292,30 @@ Detalhes da Reunião:
 I. Recapitulação da reunião anterior
 - Foi repassado os tópicos principais da reunião anterior;
 - O design apresentou o protótipo que foi finalizado;
-- Foi solicitado a presença do cliente na próxima reunião;
 - Os analistas entregaram todos os requisitos prontos;
 
 
 
 II. Conclusão
-- A próxima reunião será realizada em 24/05/2024.
+- A próxima reunião será realizada em 02/07/2024.
+
+## Reunião XVI (22/05/2024)
+Local: Sala de aula
+<br>
+Data: 02/07/2024
+<br>
+Hora: 14:58
+<br>
+
+
+Detalhes da Reunião:
+<br>
+I. Recapitulação da reunião anterior
+- Os programadoes finalizaram o produto final;
+- O design foi apresentado pois foi finalizado;
+- O cliente estava presente;
+
+
+
+II. Conclusão
+- Trabalho concluído.
